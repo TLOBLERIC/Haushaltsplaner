@@ -1,0 +1,23 @@
+Ignoriere Build- und temporäre Dateien
+
+*.log *.tmp *.bak
+
+Ignoriere Abhängigkeitsordner
+
+node_modules/ vendor/
+
+Ignoriere Konfigurationsdateien mit sensiblen Daten
+
+.env .config
+
+Ignoriere Betriebssystem-spezifische Dateien
+
+.DS_Store Thumbs.db
+
+Ignoriere IDE-spezifische Dateien
+
+.idea/ .vscode/ *.suo *.user
+
+Ignoriere kompilierte Dateien
+
+*.class *.pyc *.o *.so

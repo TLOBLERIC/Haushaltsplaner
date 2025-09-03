@@ -1,0 +1,440 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProjektPraxistraining\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\assignedtaskspagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\assignedtaskspagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\taskdetailpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\taskdetailpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\taskcreatepagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\taskcreatepagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\assignedtaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\assignedtaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\assignedtaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\assignedtaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\taskeditpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\taskeditpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskcreatepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskcreatepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskcreatepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskcreatepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pagemodels\\loginpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pagemodels\\loginpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\pages\\taskeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\pages\\taskeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|c:\\projektpraxistraining\\householdapp\\converters\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ACFC1FD-758F-4BDB-8D10-51641198DA9F}|HouseholdApp\\HouseholdApp.csproj|solutionrelative:householdapp\\converters\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\MainPageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\MainPageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\MainPageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\MainPageModel.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAowKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:31:08.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssignedTasksPageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\AssignedTasksPageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\AssignedTasksPageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\AssignedTasksPageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\AssignedTasksPageModel.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAowJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:41:58.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "HouseholdApp\\Pages\\MainPage.xaml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwEYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T12:07:02.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "HouseholdApp\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:29:59.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskDetailPage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskDetailPage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskDetailPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIAwwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:16:38.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskDetailPageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskDetailPageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\TaskDetailPageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskDetailPageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\TaskDetailPageModel.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:35:36.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskCreatePageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskCreatePageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\TaskCreatePageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskCreatePageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\TaskCreatePageModel.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:43:51.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Models\\TaskItem.cs",
+              "RelativeToolTip": "HouseholdApp\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:42:41.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Services\\AuthService.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\AuthService.cs",
+              "RelativeToolTip": "HouseholdApp\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:30:22.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AssignedTasksPage.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\AssignedTasksPage.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\AssignedTasksPage.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\AssignedTasksPage.xaml",
+              "RelativeToolTip": "HouseholdApp\\Pages\\AssignedTasksPage.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowD0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T12:35:32.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AssignedTasksPage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\AssignedTasksPage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\AssignedTasksPage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\AssignedTasksPage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\AssignedTasksPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:16:19.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskEditPageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskEditPageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\TaskEditPageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\TaskEditPageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\TaskEditPageModel.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswJ8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:36:02.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskEditPage.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskEditPage.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskEditPage.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskEditPage.xaml",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskEditPage.xaml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowDEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T12:36:36.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskDetailPage.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskDetailPage.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskDetailPage.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskDetailPage.xaml",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskDetailPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowDAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T11:09:51.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskCreatePage.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskCreatePage.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskCreatePage.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskCreatePage.xaml",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskCreatePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T12:34:44.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskCreatePage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskCreatePage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskCreatePage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskCreatePage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskCreatePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:44:08.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:15:52.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:15:36.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginPageModel.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\LoginPageModel.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\PageModels\\LoginPageModel.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\PageModels\\LoginPageModel.cs",
+              "RelativeToolTip": "HouseholdApp\\PageModels\\LoginPageModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:30:38.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\App.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\App.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T08:38:04.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\MauiProgram.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\MauiProgram.cs",
+              "RelativeToolTip": "HouseholdApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:13:42.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\App.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\App.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\App.xaml",
+              "RelativeToolTip": "HouseholdApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T11:13:55.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Services\\NavigationService.cs",
+              "RelativeToolTip": "HouseholdApp\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:33:44.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaskEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Pages\\TaskEditPage.xaml.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Pages\\TaskEditPage.xaml.cs",
+              "RelativeToolTip": "HouseholdApp\\Pages\\TaskEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:16:39.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "HouseholdApp\\AppShell.xaml",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\AppShell.xaml",
+              "RelativeToolTip": "HouseholdApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T11:23:11.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BoolToStatusConverter.cs",
+              "DocumentMoniker": "C:\\ProjektPraxistraining\\HouseholdApp\\Converters\\BoolToStatusConverter.cs",
+              "RelativeDocumentMoniker": "HouseholdApp\\Converters\\BoolToStatusConverter.cs",
+              "ToolTip": "C:\\ProjektPraxistraining\\HouseholdApp\\Converters\\BoolToStatusConverter.cs",
+              "RelativeToolTip": "HouseholdApp\\Converters\\BoolToStatusConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:21:55.434Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

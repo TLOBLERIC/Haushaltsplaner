@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="HouseholdApp.Pages.AssignedTasksPage"
+             Title="Ausgeteilte Aufträge">
+    <!-- Toolbar mit Menü-Button -->
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Menü" Command="{Binding ToggleMenuCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <Grid Padding="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Ausklappbares Menü -->
+        <VerticalStackLayout Grid.Row="0"
+                             BackgroundColor="LightGray"
+                             Padding="10"
+                             Spacing="10"
+                             IsVisible="{Binding IsMenuVisible}">
+            <Button Text="Erhaltene Aufträge" Command="{Binding NavigateToMainPageCommand}" />
+            <Button Text="Auftrag erstellen" Command="{Binding NavigateToCreateTaskCommand}" />
+            <Button Text="Ausgeteilte Aufträge" Command="{Binding NavigateToAssignedTasksCommand}" />
+            <Button Text="Abmelden" Command="{Binding LogoutCommand}" />
+        </VerticalStackLayout>
+
+        <!-- Filter Dropdown -->
+        <Picker Grid.Row="1"
+                Title="Filter"
+                ItemsSource="{Binding MenuOptions}"
+                SelectedItem="{Binding SelectedMenuOption, Mode=TwoWay}"
+                HorizontalOptions="FillAndExpand" />
+
+        <!-- Neuer Auftrag Button -->
+        <StackLayout Grid.Row="2" Orientation="Horizontal" Spacing="10" Margin="0,10,0,10">
+            <Button Text="Neuer Auftrag" Command="{Binding CreateTaskCommand}" />
+        </StackLayout>
+
+        <!-- Task List -->
+        <CollectionView Grid.Row="3" ItemsSource="{Binding FilteredTasks}" SelectionMode="None">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto">
+                        <!-- Task Name -->
+                        <Label Text="{Binding Name}" FontSize="Medium" VerticalOptions="Center" />
+                        <!-- Edit Button -->
+                        <Button Grid.Column="1"
+                                Text="Bearbeiten"
+                                Command="{Binding Path=BindingContext.EditTaskCommand, Source={RelativeSource AncestorType={x:Type ContentPage}}}"
+                                CommandParameter="{Binding .}" />
+                        <!-- Due Date -->
+                        <Label Grid.Row="1"
+                               Text="{Binding DueDate, StringFormat='Fällig: {0:dd.MM.yyyy}'}"
+                               FontSize="Small"
+                               TextColor="Gray" />
+                        <!-- Priority -->
+                        <Label Grid.Row="2"
+                               Text="{Binding Priority, StringFormat='Wichtigkeit: {0}'}"
+                               FontSize="Small"
+                               TextColor="Gray" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

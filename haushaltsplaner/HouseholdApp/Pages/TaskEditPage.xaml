@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HouseholdApp.Pages.TaskEditPage"
+             Title="Auftrag bearbeiten">
+    <!-- Toolbar mit Menü-Button -->
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Menü" Command="{Binding ToggleMenuCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Ausklappbares Menü -->
+            <VerticalStackLayout BackgroundColor="LightGray"
+                                 Padding="10"
+                                 Spacing="10"
+                                 IsVisible="{Binding IsMenuVisible}">
+                <Button Text="Erhaltene Aufträge" Command="{Binding NavigateToMainPageCommand}" />
+                <Button Text="Auftrag erstellen" Command="{Binding NavigateToCreateTaskCommand}" />
+                <Button Text="Ausgeteilte Aufträge" Command="{Binding NavigateToAssignedTasksCommand}" />
+                <Button Text="Abmelden" Command="{Binding LogoutCommand}" />
+            </VerticalStackLayout>
+
+            <Label Text="Auftrag bearbeiten" FontSize="Title" />
+
+            <Entry Placeholder="Auftragsname" Text="{Binding TaskName}" />
+
+            <Entry Placeholder="Beschreibung" Text="{Binding Description}" />
+
+            <DatePicker Date="{Binding DueDate}" MinimumDate="2023-01-01" />
+
+            <Picker Title="Zugewiesen an"
+                    ItemsSource="{Binding Users}"
+                    ItemDisplayBinding="{Binding Username}"
+                    SelectedItem="{Binding SelectedUser, Mode=TwoWay}" />
+
+            <Picker Title="Geschätzte Dauer (Minuten)"
+                    ItemsSource="{Binding Durations}"
+                    SelectedItem="{Binding EstimatedDuration, Mode=TwoWay}" />
+
+            <Picker Title="Wichtigkeit"
+                    ItemsSource="{Binding Priorities}"
+                    SelectedItem="{Binding SelectedPriority, Mode=TwoWay}" />
+
+            <Button Text="Speichern" Command="{Binding SaveTaskCommand}" />
+
+            <Button Text="Zurück" Command="{Binding GoBackCommand}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

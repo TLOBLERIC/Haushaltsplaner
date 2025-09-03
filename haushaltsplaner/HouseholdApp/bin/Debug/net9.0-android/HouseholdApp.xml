@@ -1,0 +1,659 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HouseholdApp</name>
+    </assembly>
+    <members>
+        <member name="T:HouseholdApp.Models.TaskItem">
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.Models.TaskItem.IsCompleted">
+            <inheritdoc cref="F:HouseholdApp.Models.TaskItem._isCompleted"/>
+        </member>
+        <member name="P:HouseholdApp.Models.TaskItem.Priority">
+            <inheritdoc cref="F:HouseholdApp.Models.TaskItem._priority"/>
+        </member>
+        <member name="T:HouseholdApp.PageModels.AssignedTasksPageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.Tasks">
+            <inheritdoc cref="F:HouseholdApp.PageModels.AssignedTasksPageModel._tasks"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.FilteredTasks">
+            <inheritdoc cref="F:HouseholdApp.PageModels.AssignedTasksPageModel._filteredTasks"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.MenuOptions">
+            <inheritdoc cref="F:HouseholdApp.PageModels.AssignedTasksPageModel._menuOptions"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.SelectedMenuOption">
+            <inheritdoc cref="F:HouseholdApp.PageModels.AssignedTasksPageModel._selectedMenuOption"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.IsMenuVisible">
+            <inheritdoc cref="F:HouseholdApp.PageModels.AssignedTasksPageModel._isMenuVisible"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.createTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.CreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.CreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.CreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.editTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.EditTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.EditTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.EditTask(HouseholdApp.Models.TaskItem)"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.navigateToMainPageCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToMainPageCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToMainPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToMainPage"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.navigateToCreateTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToCreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToCreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToCreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.navigateToAssignedTasksCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToAssignedTasksCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToAssignedTasksCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.NavigateToAssignedTasks"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.toggleMenuCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.ToggleMenuCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.ToggleMenuCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.ToggleMenu"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.AssignedTasksPageModel.logoutCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.AssignedTasksPageModel.LogoutCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.AssignedTasksPageModel.LogoutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.AssignedTasksPageModel.Logout"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.PageModels.LoginPageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.LoginPageModel.Username">
+            <inheritdoc cref="F:HouseholdApp.PageModels.LoginPageModel._username"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.LoginPageModel.Password">
+            <inheritdoc cref="F:HouseholdApp.PageModels.LoginPageModel._password"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.LoginPageModel.loginCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.LoginPageModel.LoginCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.LoginPageModel.LoginCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.LoginPageModel.Login"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.LoginPageModel.registerCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.LoginPageModel.RegisterCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.LoginPageModel.RegisterCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.LoginPageModel.Register"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.PageModels.MainPageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.Tasks">
+            <inheritdoc cref="F:HouseholdApp.PageModels.MainPageModel._tasks"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.FilteredTasks">
+            <inheritdoc cref="F:HouseholdApp.PageModels.MainPageModel._filteredTasks"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.MenuOptions">
+            <inheritdoc cref="F:HouseholdApp.PageModels.MainPageModel._menuOptions"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.IsMenuVisible">
+            <inheritdoc cref="F:HouseholdApp.PageModels.MainPageModel._isMenuVisible"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.toggleTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.ToggleTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.ToggleTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.ToggleTask(HouseholdApp.Models.TaskItem)"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.viewDetailsCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.ViewDetailsCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.ViewDetailsCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.ViewDetails(HouseholdApp.Models.TaskItem)"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.navigateToMainPageCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.NavigateToMainPageCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.NavigateToMainPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.NavigateToMainPage"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.navigateToCreateTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.NavigateToCreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.NavigateToCreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.NavigateToCreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.navigateToAssignedTasksCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.NavigateToAssignedTasksCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.NavigateToAssignedTasksCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.NavigateToAssignedTasks"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.toggleMenuCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.ToggleMenuCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.ToggleMenuCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.ToggleMenu"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.MainPageModel.logoutCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.MainPageModel.LogoutCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.MainPageModel.LogoutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.MainPageModel.Logout"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.PageModels.TaskCreatePageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.TaskName">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._taskName"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.Description">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._description"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.DueDate">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._dueDate"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.Users">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._users"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.SelectedUser">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._selectedUser"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.Durations">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._durations"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.EstimatedDuration">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._estimatedDuration"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.IsMenuVisible">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._isMenuVisible"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.Priorities">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._priorities"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.SelectedPriority">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskCreatePageModel._selectedPriority"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.createTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.CreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.CreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.CreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.navigateToMainPageCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToMainPageCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToMainPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToMainPage"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.navigateToCreateTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToCreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToCreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToCreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.navigateToAssignedTasksCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToAssignedTasksCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToAssignedTasksCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.NavigateToAssignedTasks"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.toggleMenuCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.ToggleMenuCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.ToggleMenuCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.ToggleMenu"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskCreatePageModel.logoutCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskCreatePageModel.LogoutCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskCreatePageModel.LogoutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskCreatePageModel.Logout"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.PageModels.TaskDetailPageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.Task">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskDetailPageModel._task"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.CanEdit">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskDetailPageModel._canEdit"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.TaskId">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskDetailPageModel._taskId"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.IsMenuVisible">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskDetailPageModel._isMenuVisible"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.editTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.EditTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.EditTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.EditTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.goBackCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.GoBackCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.GoBackCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.GoBack"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.navigateToMainPageCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToMainPageCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToMainPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToMainPage"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.navigateToCreateTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToCreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToCreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToCreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.navigateToAssignedTasksCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToAssignedTasksCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToAssignedTasksCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.NavigateToAssignedTasks"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.toggleMenuCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.ToggleMenuCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.ToggleMenuCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.ToggleMenu"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskDetailPageModel.logoutCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskDetailPageModel.LogoutCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskDetailPageModel.LogoutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskDetailPageModel.Logout"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.PageModels.TaskEditPageModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.TaskId">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._taskId"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.TaskName">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._taskName"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.Description">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._description"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.DueDate">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._dueDate"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.Users">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._users"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.SelectedUser">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._selectedUser"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.Durations">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._durations"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.EstimatedDuration">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._estimatedDuration"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.IsMenuVisible">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._isMenuVisible"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.Priorities">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._priorities"/>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.SelectedPriority">
+            <inheritdoc cref="F:HouseholdApp.PageModels.TaskEditPageModel._selectedPriority"/>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.saveTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.SaveTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.SaveTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.SaveTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.goBackCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.GoBackCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.GoBackCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.GoBack"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.navigateToMainPageCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToMainPageCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToMainPageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.NavigateToMainPage"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.navigateToCreateTaskCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToCreateTaskCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToCreateTaskCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.NavigateToCreateTask"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.navigateToAssignedTasksCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToAssignedTasksCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.NavigateToAssignedTasksCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.NavigateToAssignedTasks"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.toggleMenuCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.ToggleMenuCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.ToggleMenuCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.ToggleMenu"/>.</summary>
+        </member>
+        <member name="F:HouseholdApp.PageModels.TaskEditPageModel.logoutCommand">
+            <summary>The backing field for <see cref="P:HouseholdApp.PageModels.TaskEditPageModel.LogoutCommand"/>.</summary>
+        </member>
+        <member name="P:HouseholdApp.PageModels.TaskEditPageModel.LogoutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:HouseholdApp.PageModels.TaskEditPageModel.Logout"/>.</summary>
+        </member>
+        <member name="T:HouseholdApp.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Button.TextColorTo(Microsoft.Maui.Controls.Button,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_DatePicker.TextColorTo(Microsoft.Maui.Controls.DatePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Editor.TextColorTo(Microsoft.Maui.Controls.Editor,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Entry.TextColorTo(Microsoft.Maui.Controls.Entry,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_InputView.TextColorTo(Microsoft.Maui.Controls.InputView,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Label.TextColorTo(Microsoft.Maui.Controls.Label,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Picker.TextColorTo(Microsoft.Maui.Controls.Picker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_RadioButton.TextColorTo(Microsoft.Maui.Controls.RadioButton,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_SearchBar.TextColorTo(Microsoft.Maui.Controls.SearchBar,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_TimePicker.TextColorTo(Microsoft.Maui.Controls.TimePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsCompleted">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsCompleted" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Priority">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Priority" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Tasks">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Tasks" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FilteredTasks">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FilteredTasks" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MenuOptions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MenuOptions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedMenuOption">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedMenuOption" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsMenuVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsMenuVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Username">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Username" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TaskName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TaskName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Description">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Description" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DueDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DueDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Users">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Users" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedUser">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedUser" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Durations">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Durations" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.EstimatedDuration">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "EstimatedDuration" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Priorities">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Priorities" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedPriority">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedPriority" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Task">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Task" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CanEdit">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CanEdit" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TaskId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TaskId" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsCompleted">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsCompleted" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Priority">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Priority" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Tasks">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Tasks" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FilteredTasks">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FilteredTasks" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MenuOptions">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MenuOptions" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedMenuOption">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedMenuOption" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsMenuVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsMenuVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Username">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Username" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TaskName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TaskName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Description">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Description" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DueDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DueDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Users">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Users" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedUser">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedUser" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Durations">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Durations" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.EstimatedDuration">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "EstimatedDuration" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Priorities">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Priorities" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedPriority">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedPriority" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Task">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Task" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CanEdit">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CanEdit" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TaskId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TaskId" generated properties.</summary>
+        </member>
+    </members>
+</doc>

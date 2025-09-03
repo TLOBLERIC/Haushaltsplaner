@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HouseholdApp.Pages.TaskDetailPage"
+             Title="Auftragsdetails">
+    <!-- Toolbar mit Menü-Button -->
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Menü" Command="{Binding ToggleMenuCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Ausklappbares Menü -->
+            <VerticalStackLayout BackgroundColor="LightGray"
+                                 Padding="10"
+                                 Spacing="10"
+                                 IsVisible="{Binding IsMenuVisible}">
+                <Button Text="Erhaltene Aufträge" Command="{Binding NavigateToMainPageCommand}" />
+                <Button Text="Auftrag erstellen" Command="{Binding NavigateToCreateTaskCommand}" />
+                <Button Text="Ausgeteilte Aufträge" Command="{Binding NavigateToAssignedTasksCommand}" />
+                <Button Text="Abmelden" Command="{Binding LogoutCommand}" />
+            </VerticalStackLayout>
+
+            <Label Text="Auftragsdetails" FontSize="Title" />
+
+            <Label Text="{Binding Task.Name}" FontSize="Large" />
+
+            <Label Text="{Binding Task.Description}" FontSize="Medium" />
+
+            <Label Text="{Binding Task.DueDate, StringFormat='Fällig: {0:dd.MM.yyyy}'}" />
+
+            <Label Text="{Binding Task.AssignedTo, StringFormat='Zugewiesen an: {0}'}" />
+
+            <Label Text="{Binding Task.CreatedBy, StringFormat='Erstellt von: {0}'}" />
+
+            <Label Text="{Binding Task.EstimatedDuration, StringFormat='Geschätzte Dauer: {0} Minuten'}" />
+
+            <Label Text="{Binding Task.Priority, StringFormat='Wichtigkeit: {0}'}" />
+
+            <Label Text="{Binding Task.IsCompleted, StringFormat='Erledigt: {0}'}" />
+
+            <Button Text="Bearbeiten"
+                    Command="{Binding EditTaskCommand}"
+                    IsVisible="{Binding CanEdit}" />
+
+            <Button Text="Zurück" Command="{Binding GoBackCommand}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

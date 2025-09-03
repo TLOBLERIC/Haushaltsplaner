@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HouseholdApp.Pages.LoginPage"
+             Title="Login"
+             BackgroundColor="#FFFFFF">
+    <StackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <Label Text="Willkommen bei Haushaltsaufgaben" FontSize="30" FontAttributes="Bold" TextColor="#2E2E2E" HorizontalOptions="Center" />
+        <Label Text="Benutzername" FontSize="20" TextColor="#2E2E2E" />
+        <Entry Placeholder="Benutzername eingeben" Text="{Binding Username}" BackgroundColor="#F9F9F9" PlaceholderColor="#999999" FontSize="20" HeightRequest="50" />
+        <Label Text="Passwort" FontSize="20" TextColor="#2E2E2E" />
+        <Entry Placeholder="Passwort eingeben" Text="{Binding Password}" IsPassword="True" BackgroundColor="#F9F9F9" PlaceholderColor="#999999" FontSize="20" HeightRequest="50" />
+        <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Spacing="15">
+            <Button Text="Einloggen" Command="{Binding LoginCommand}" BackgroundColor="#4682B4" TextColor="#FFFFFF" FontSize="20" CornerRadius="10" Padding="15,10" HeightRequest="50" />
+            <Button Text="Registrieren" Command="{Binding RegisterCommand}" BackgroundColor="#4682B4" TextColor="#FFFFFF" FontSize="20" CornerRadius="10" Padding="15,10" HeightRequest="50" />
+        </StackLayout>
+    </StackLayout>
+</ContentPage>
